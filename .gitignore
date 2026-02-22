@@ -1,0 +1,6 @@
+node_modules/
+allure-results/
+allure-report/
+artifacts/screenshots/
+*.log
+.DS_Store
